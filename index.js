@@ -3,7 +3,7 @@ const express = require('express');
 const { supabase } = require('./database.js');
 const cors = require('cors')
 
-
+console.log('server started')
 const app = express();
 app.use(cors());
 app.use(express.json());
