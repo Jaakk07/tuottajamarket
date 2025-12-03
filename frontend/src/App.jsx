@@ -18,7 +18,7 @@ const App = () => {
 
   useEffect(() => {
     axios
-      .get('http://localhost:3000/products/')
+      .get('/products')
       .then(response => {
         setProducts(response.data)
       })
@@ -26,7 +26,7 @@ const App = () => {
 
   useEffect(() => {
     axios
-      .get('http://localhost:3000/categories/')
+      .get('/categories')
       .then(response => {
         setCategories(response.data)
       })
@@ -129,7 +129,7 @@ const App = () => {
     }
 
     axios
-      .post('http://localhost:3000/orders', orderObject)
+      .post('/orders', orderObject)
       .then(response => {
         setOrders(orders.concat(response.data))
         setName('')

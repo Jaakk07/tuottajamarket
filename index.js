@@ -5,8 +5,9 @@ const cors = require('cors')
 
 
 const app = express();
+app.use(cors());
 app.use(express.json());
-app.use(cors())
+app.use(express.static('dist'));
 
 app.get('/products', async (request, response) => {
     const { data, error } = await supabase
