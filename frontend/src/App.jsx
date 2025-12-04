@@ -117,7 +117,13 @@ const App = () => {
   }
 
   const cartCount = cart.reduce((sum, item) => sum + item.quantity, 0)
+
   const addOrder = (event) => {
+    const form = event.currentTarget
+
+    if (!form.checkValidity()) {
+      return
+    }
     event.preventDefault()
 
     const orderObject = {
