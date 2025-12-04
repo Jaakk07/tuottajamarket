@@ -268,11 +268,11 @@ const App = () => {
                 </div>
                 <div className='orderForm'>
                   <form onSubmit={addOrder}>
-                    <input className='formInput' value={name} onChange={(event) => setName(event.target.value)} placeholder='Nimi'></input>
+                    <input className='formInput' value={name} onChange={(event) => setName(event.target.value)} placeholder='Nimi' required></input>
                     <br />
-                    <input className='formInput' value={email} onChange={(event) => setEmail(event.target.value)} placeholder='Sähköpostiosoite'></input>
+                    <input className='formInput' value={email} onChange={(event) => setEmail(event.target.value)} placeholder='Sähköpostiosoite' required></input>
                     <br />
-                    <input className='formInput' value={phone} onChange={(event) => setPhone(event.target.value)} placeholder='Puhelinnumero'></input>
+                    <input className='formInput' value={phone} onChange={(event) => setPhone(event.target.value)} placeholder='Puhelinnumero' required></input>
                     <br />
                     <button className='formBtn' type='submit'>Tee tilaus →</button>
                   </form>
